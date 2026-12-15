@@ -18,6 +18,7 @@ def main():
     parser.add_argument("--speaker", help="Only generate for this game character")
     parser.add_argument("--model", default="ASLP-lab/Cosyvoice2-Yue")
     parser.add_argument("--model-dir", type=Path, help="Local model weights downloaded from Hugging Face")
+    parser.add_argument("--raw-text", action="store_true", help="Use already-spelled-out dialogue without external text normalization resources")
     parser.add_argument("--limit", default=3, type=int)
     parser.add_argument("--takes", default=2, type=int)
     parser.add_argument("--output", default=Path("wenet-candidates"), type=Path)
@@ -37,6 +38,20 @@ def main():
         parser.error("Reference recording not found")
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
+    if args.raw_text:
+        # The pinned CosyVoice frontend initializes its optional normalizers
+        # eagerly, even when inference uses text_frontend=False.
+        # Avoid that network dependency only for explicitly prepared text.
+        import cosyvoice.cli.frontend as frontend
+        class DisabledNormalizer:
+            def __init__(self, *args, **kwargs):
+                pass
+            def normalize(self, text):
+                raise RuntimeError("Raw-text mode requires text_frontend=False")
+        frontend.use_ttsfrd = False
+        frontend.ZhNormalizer = DisabledNormalizer
+        frontend.EnNormalizer = DisabledNormalizer
+        print("Raw-text mode: no ModelScope normalizer download.", flush=True)
     model = CosyVoice2(str(args.model_dir.resolve()) if args.model_dir else args.model, load_jit=False, load_trt=False, fp16=False)
     prompt = load_wav(str(args.reference.resolve()), 16000)
     pack = {"version": 1, "candidates": []}
@@ -48,7 +63,7 @@ def main():
             # Use the model's Cantonese instruction, not artificial pitch shifts.
             with torch.inference_mode():
                 parts = [x["tts_speech"].detach().cpu() for x in
-                         model.inference_instruct2(text, "用粤语说这句话", prompt, stream=False)]
+                         model.inference_instruct2(text, "用粤语说这句话", prompt, stream=False, text_frontend=not args.raw_text)]
             if not parts:
                 raise RuntimeError(f"No speech generated for {speaker}: {text}")
             waveform = torch.cat(parts, dim=-1)
