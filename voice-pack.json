@@ -20,11 +20,23 @@
     "audio/beta-voice-14.json",
     "audio/beta-voice-15.json",
     "audio/beta-voice-16.json",
-    "audio/beta-voice-17.json"
+    "audio/beta-voice-17.json",
+    "audio/chloe-beta-00.json",
+    "audio/chloe-beta-01.json",
+    "audio/chloe-beta-02.json",
+    "audio/chloe-beta-03.json",
+    "audio/chloe-beta-04.json",
+    "audio/chloe-beta-05.json",
+    "audio/chloe-beta-06.json",
+    "audio/chloe-beta-07.json",
+    "audio/chloe-beta-08.json",
+    "audio/chloe-beta-09.json",
+    "audio/chloe-beta-10.json"
   ],
   "counts": {
     "Mei": 157,
-    "Radio": 48
+    "Radio": 48,
+    "Chloe": 133
   },
   "description": "Fictional, AI-generated Cantonese dialogue. Beta pronunciation not certified."
 }
