@@ -1,0 +1,329 @@
+{
+  "version": 1,
+  "requests": [
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 天文台話今日會落雨。 出門口記得帶遮。 財經消息方面，隔夜五年期掉期利率上升。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "The Observatory says it will rain today.",
+      "market": "up"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 天文台話今日會落雨。 出門口記得帶遮。 財經消息方面，隔夜五年期掉期利率下跌。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "The Observatory says it will rain today.",
+      "market": "down"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 天文台話今日會落雨。 出門口記得帶遮。 財經消息方面，隔夜五年期掉期利率變動不大。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "The Observatory says it will rain today.",
+      "market": "flat"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 今日天氣好熱。 市民外出時記得飲多啲水。 財經消息方面，隔夜五年期掉期利率上升。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "It will be very hot today.",
+      "market": "up"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 今日天氣好熱。 市民外出時記得飲多啲水。 財經消息方面，隔夜五年期掉期利率下跌。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "It will be very hot today.",
+      "market": "down"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 今日天氣好熱。 市民外出時記得飲多啲水。 財經消息方面，隔夜五年期掉期利率變動不大。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "It will be very hot today.",
+      "market": "flat"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 今日有幾陣驟雨。 出門口前留意最新天氣消息。 財經消息方面，隔夜五年期掉期利率上升。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "There will be a few showers today.",
+      "market": "up"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 今日有幾陣驟雨。 出門口前留意最新天氣消息。 財經消息方面，隔夜五年期掉期利率下跌。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "There will be a few showers today.",
+      "market": "down"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 今日有幾陣驟雨。 出門口前留意最新天氣消息。 財經消息方面，隔夜五年期掉期利率變動不大。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "There will be a few showers today.",
+      "market": "flat"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 港鐵服務大致正常。 返工嘅朋友可以預早少少出門口。 財經消息方面，隔夜五年期掉期利率上升。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "MTR services are largely normal.",
+      "market": "up"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 港鐵服務大致正常。 返工嘅朋友可以預早少少出門口。 財經消息方面，隔夜五年期掉期利率下跌。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "MTR services are largely normal.",
+      "market": "down"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 港鐵服務大致正常。 返工嘅朋友可以預早少少出門口。 財經消息方面，隔夜五年期掉期利率變動不大。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "MTR services are largely normal.",
+      "market": "flat"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 今朝交通有啲擠塞。 駕駛人士請留意路面情況。 財經消息方面，隔夜五年期掉期利率上升。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "Traffic is a bit congested this morning.",
+      "market": "up"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 今朝交通有啲擠塞。 駕駛人士請留意路面情況。 財經消息方面，隔夜五年期掉期利率下跌。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "Traffic is a bit congested this morning.",
+      "market": "down"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 今朝交通有啲擠塞。 駕駛人士請留意路面情況。 財經消息方面，隔夜五年期掉期利率變動不大。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "Traffic is a bit congested this morning.",
+      "market": "flat"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 今晚氣溫會跌。 夜晚出街記得帶件外套。 財經消息方面，隔夜五年期掉期利率上升。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "Temperatures will fall tonight.",
+      "market": "up"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 今晚氣溫會跌。 夜晚出街記得帶件外套。 財經消息方面，隔夜五年期掉期利率下跌。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "Temperatures will fall tonight.",
+      "market": "down"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 今晚氣溫會跌。 夜晚出街記得帶件外套。 財經消息方面，隔夜五年期掉期利率變動不大。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "Temperatures will fall tonight.",
+      "market": "flat"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 港鐵港島綫有輕微延誤。 乘客請預留多啲交通時間。 財經消息方面，隔夜五年期掉期利率上升。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "There are minor delays on the MTR Island Line.",
+      "market": "up"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 港鐵港島綫有輕微延誤。 乘客請預留多啲交通時間。 財經消息方面，隔夜五年期掉期利率下跌。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "There are minor delays on the MTR Island Line.",
+      "market": "down"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 港鐵港島綫有輕微延誤。 乘客請預留多啲交通時間。 財經消息方面，隔夜五年期掉期利率變動不大。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "There are minor delays on the MTR Island Line.",
+      "market": "flat"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 今日部分地區有雷暴。 市民應避免喺空曠地方逗留。 財經消息方面，隔夜五年期掉期利率上升。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "There will be thunderstorms in some areas today.",
+      "market": "up"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 今日部分地區有雷暴。 市民應避免喺空曠地方逗留。 財經消息方面，隔夜五年期掉期利率下跌。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "There will be thunderstorms in some areas today.",
+      "market": "down"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 今日部分地區有雷暴。 市民應避免喺空曠地方逗留。 財經消息方面，隔夜五年期掉期利率變動不大。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "There will be thunderstorms in some areas today.",
+      "market": "flat"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 今日天氣炎熱，濕度亦都比較高。 外出時記得補充水分。 財經消息方面，隔夜五年期掉期利率上升。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "It will be hot today, with relatively high humidity.",
+      "market": "up"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 今日天氣炎熱，濕度亦都比較高。 外出時記得補充水分。 財經消息方面，隔夜五年期掉期利率下跌。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "It will be hot today, with relatively high humidity.",
+      "market": "down"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 今日天氣炎熱，濕度亦都比較高。 外出時記得補充水分。 財經消息方面，隔夜五年期掉期利率變動不大。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "It will be hot today, with relatively high humidity.",
+      "market": "flat"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 渡輪服務暫時維持正常。 乘客可留意最新航班消息。 財經消息方面，隔夜五年期掉期利率上升。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "Ferry services remain normal for now.",
+      "market": "up"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 渡輪服務暫時維持正常。 乘客可留意最新航班消息。 財經消息方面，隔夜五年期掉期利率下跌。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "Ferry services remain normal for now.",
+      "market": "down"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 渡輪服務暫時維持正常。 乘客可留意最新航班消息。 財經消息方面，隔夜五年期掉期利率變動不大。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "Ferry services remain normal for now.",
+      "market": "flat"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 中環部分路段有道路工程。 駕駛人士請留意交通改道安排。 財經消息方面，隔夜五年期掉期利率上升。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "Roadworks are taking place on some sections of road in Central.",
+      "market": "up"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 中環部分路段有道路工程。 駕駛人士請留意交通改道安排。 財經消息方面，隔夜五年期掉期利率下跌。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "Roadworks are taking place on some sections of road in Central.",
+      "market": "down"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 中環部分路段有道路工程。 駕駛人士請留意交通改道安排。 財經消息方面，隔夜五年期掉期利率變動不大。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "Roadworks are taking place on some sections of road in Central.",
+      "market": "flat"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 今晚海旁有陣風。 喺海旁活動嘅市民請小心。 財經消息方面，隔夜五年期掉期利率上升。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "There will be gusts along the waterfront tonight.",
+      "market": "up"
+    },
+    {
+      "speaker": "Radio",
+      "text": "早晨，而家係朝早六點四十五分，以下係今朝嘅消息。 今晚海旁有陣風。 喺海旁活動嘅市民請小心。 財經消息方面，隔夜五年期掉期利率下跌。 稍後再為大家報道最新消息。",
+      "type": "broadcast",
+      "topic": "There will be gusts along the waterfront tonight.",
+      "market": "down"
+    },
+    {
+      "speaker": "Radio",
+      "text": "各位早晨，歡迎收聽香港晨早快線。 今晚海旁有陣風。 喺海旁活動嘅市民請小心。 財經消息方面，隔夜五年期掉期利率變動不大。 以上係今朝嘅消息，多謝收聽。",
+      "type": "broadcast",
+      "topic": "There will be gusts along the waterfront tonight.",
+      "market": "flat"
+    },
+    {
+      "speaker": "Radio",
+      "text": "天文台話今日會落雨。",
+      "type": "quiz",
+      "topic": "The Observatory says it will rain today."
+    },
+    {
+      "speaker": "Radio",
+      "text": "今日天氣好熱。",
+      "type": "quiz",
+      "topic": "It will be very hot today."
+    },
+    {
+      "speaker": "Radio",
+      "text": "今日有幾陣驟雨。",
+      "type": "quiz",
+      "topic": "There will be a few showers today."
+    },
+    {
+      "speaker": "Radio",
+      "text": "港鐵服務大致正常。",
+      "type": "quiz",
+      "topic": "MTR services are largely normal."
+    },
+    {
+      "speaker": "Radio",
+      "text": "今朝交通有啲擠塞。",
+      "type": "quiz",
+      "topic": "Traffic is a bit congested this morning."
+    },
+    {
+      "speaker": "Radio",
+      "text": "今晚氣溫會跌。",
+      "type": "quiz",
+      "topic": "Temperatures will fall tonight."
+    },
+    {
+      "speaker": "Radio",
+      "text": "港鐵港島綫有輕微延誤。",
+      "type": "quiz",
+      "topic": "There are minor delays on the MTR Island Line."
+    },
+    {
+      "speaker": "Radio",
+      "text": "今日部分地區有雷暴。",
+      "type": "quiz",
+      "topic": "There will be thunderstorms in some areas today."
+    },
+    {
+      "speaker": "Radio",
+      "text": "今日天氣炎熱，濕度亦都比較高。",
+      "type": "quiz",
+      "topic": "It will be hot today, with relatively high humidity."
+    },
+    {
+      "speaker": "Radio",
+      "text": "渡輪服務暫時維持正常。",
+      "type": "quiz",
+      "topic": "Ferry services remain normal for now."
+    },
+    {
+      "speaker": "Radio",
+      "text": "中環部分路段有道路工程。",
+      "type": "quiz",
+      "topic": "Roadworks are taking place on some sections of road in Central."
+    },
+    {
+      "speaker": "Radio",
+      "text": "今晚海旁有陣風。",
+      "type": "quiz",
+      "topic": "There will be gusts along the waterfront tonight."
+    }
+  ]
+}
