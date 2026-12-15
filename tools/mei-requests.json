@@ -1,0 +1,911 @@
+{
+  "version": 1,
+  "requests": [
+    {
+      "speaker": "Mei",
+      "text": "開始習慣喇。",
+      "category": "spoken reply practice",
+      "en": "I'm starting to get used to it."
+    },
+    {
+      "speaker": "Mei",
+      "text": "仲有好多嘢要學。",
+      "category": "spoken reply practice",
+      "en": "I still have a lot to learn."
+    },
+    {
+      "speaker": "Mei",
+      "text": "好呀，多謝你提我。",
+      "category": "spoken reply practice",
+      "en": "Sure, thanks for reminding me."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我想問吓個報表點睇。",
+      "category": "spoken reply practice",
+      "en": "I'd like to ask how to read the report."
+    },
+    {
+      "speaker": "Mei",
+      "text": "一陣開會，你想唔想講兩句？",
+      "category": "conversation",
+      "en": "We're meeting in a moment. Would you like to say a few words?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "好呀，我準備吓先。",
+      "category": "spoken reply practice",
+      "en": "Sure, let me prepare first."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我想今次先聽大家點講。",
+      "category": "spoken reply practice",
+      "en": "I'd like to listen to everyone first this time."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你鍾意食辣嘢定清淡啲嘅嘢？",
+      "category": "conversation",
+      "en": "Do you prefer spicy food or something lighter?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我幾鍾意食辣。",
+      "category": "spoken reply practice",
+      "en": "I quite like spicy food."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我鍾意清淡啲。",
+      "category": "spoken reply practice",
+      "en": "I prefer something lighter."
+    },
+    {
+      "speaker": "Mei",
+      "text": "下次可以帶你去食川菜。",
+      "category": "conversation reaction",
+      "en": "Next time I can take you for Sichuan food."
+    },
+    {
+      "speaker": "Mei",
+      "text": "咁下次搵間清淡啲嘅餐廳啦。",
+      "category": "conversation reaction",
+      "en": "Then next time let’s find somewhere with lighter food."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你平時飲奶茶定咖啡多呀？",
+      "category": "conversation",
+      "en": "Do you usually drink milk tea or coffee more often?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我平時飲奶茶多。",
+      "category": "spoken reply practice",
+      "en": "I usually drink milk tea."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我多數飲咖啡。",
+      "category": "spoken reply practice",
+      "en": "I mostly drink coffee."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我識間奶茶好出名嘅舖頭。",
+      "category": "conversation reaction",
+      "en": "I know a shop famous for milk tea."
+    },
+    {
+      "speaker": "Mei",
+      "text": "附近有間咖啡店幾好。",
+      "category": "conversation reaction",
+      "en": "There’s a pretty good coffee shop nearby."
+    },
+    {
+      "speaker": "Mei",
+      "text": "不如叫多碟餸一齊食？",
+      "category": "conversation",
+      "en": "How about ordering another dish to share?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "好呀，你想食咩？",
+      "category": "spoken reply practice",
+      "en": "Sure, what would you like?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我都幾飽喇，下次啦。",
+      "category": "spoken reply practice",
+      "en": "I'm quite full; next time."
+    },
+    {
+      "speaker": "Mei",
+      "text": "好呀，我睇吓餐牌先。",
+      "category": "conversation reaction",
+      "en": "Sure, let me look at the menu first."
+    },
+    {
+      "speaker": "Mei",
+      "text": "得，唔使勉強。",
+      "category": "conversation reaction",
+      "en": "Okay, no need to force yourself."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你試過附近間茶餐廳未呀？",
+      "category": "conversation",
+      "en": "Have you tried the nearby cha chaan teng?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "未呀，有咩好介紹？",
+      "category": "spoken reply practice",
+      "en": "Not yet. Any recommendations?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "試過呀，幾好食。",
+      "category": "spoken reply practice",
+      "en": "Yes, it's pretty good."
+    },
+    {
+      "speaker": "Mei",
+      "text": "食完飯想唔想出去行吓？",
+      "category": "conversation",
+      "en": "Want to go for a walk after lunch?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "好呀，出去抖吓氣。",
+      "category": "spoken reply practice",
+      "en": "Sure, let's get some air."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我想返公司抖陣先。",
+      "category": "spoken reply practice",
+      "en": "I'd rather go back to the office and rest."
+    },
+    {
+      "speaker": "Mei",
+      "text": "香港咁多嘢食，你最想試咩？",
+      "category": "conversation",
+      "en": "With so much food in Hong Kong, what would you most like to try?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我想試吓燒鵝。",
+      "category": "spoken reply practice",
+      "en": "I'd like to try roast goose."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我想去飲茶食點心。",
+      "category": "spoken reply practice",
+      "en": "I'd like to go for dim sum."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你學廣東話學咗幾耐呀？",
+      "category": "conversation",
+      "en": "How long have you been learning Cantonese?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我啱啱開始認真學。",
+      "category": "spoken reply practice",
+      "en": "I've only just started studying seriously."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我學過一排，不過講得唔多。",
+      "category": "spoken reply practice",
+      "en": "I've studied for a while but haven't spoken much."
+    },
+    {
+      "speaker": "Mei",
+      "text": "今餐我哋各自畀錢，定一齊計呀？",
+      "category": "conversation",
+      "en": "Shall we pay separately or together?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "各自畀啦，方便啲。",
+      "category": "spoken reply practice",
+      "en": "Separately is easier."
+    },
+    {
+      "speaker": "Mei",
+      "text": "一齊計都得。",
+      "category": "spoken reply practice",
+      "en": "Together is fine too."
+    },
+    {
+      "speaker": "Mei",
+      "text": "今日食飯時間夠唔夠呀？",
+      "category": "conversation",
+      "en": "Do we have enough time for lunch today?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "夠呀，慢慢食啦。",
+      "category": "spoken reply practice",
+      "en": "Yes, take your time."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我一陣仲有個會。",
+      "category": "spoken reply practice",
+      "en": "I still have a meeting soon."
+    },
+    {
+      "speaker": "Mei",
+      "text": "周末你想去行山定去海旁？",
+      "category": "conversation",
+      "en": "Would you rather hike or go to the waterfront this weekend?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我想去行山。",
+      "category": "spoken reply practice",
+      "en": "I'd like to hike."
+    },
+    {
+      "speaker": "Mei",
+      "text": "去海旁行吓都幾好。",
+      "category": "spoken reply practice",
+      "en": "A walk along the waterfront sounds good."
+    },
+    {
+      "speaker": "Mei",
+      "text": "下次天氣好可以一齊行山。",
+      "category": "conversation reaction",
+      "en": "Next time the weather is good we could hike together."
+    },
+    {
+      "speaker": "Mei",
+      "text": "夜晚個海旁好靚㗎。",
+      "category": "conversation reaction",
+      "en": "The waterfront is beautiful at night."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你平時鍾意聽咩音樂呀？",
+      "category": "conversation",
+      "en": "What music do you usually listen to?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我幾鍾意聽流行曲。",
+      "category": "spoken reply practice",
+      "en": "I quite like pop music."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我鍾意聽純音樂。",
+      "category": "spoken reply practice",
+      "en": "I like instrumental music."
+    },
+    {
+      "speaker": "Mei",
+      "text": "有好聽嘅歌可以介紹畀我。",
+      "category": "conversation reaction",
+      "en": "You can recommend some good songs to me."
+    },
+    {
+      "speaker": "Mei",
+      "text": "純音樂返工聽都幾好。",
+      "category": "conversation reaction",
+      "en": "Instrumental music is quite nice to listen to at work."
+    },
+    {
+      "speaker": "Mei",
+      "text": "最近有冇睇過啲好睇嘅戲？",
+      "category": "conversation",
+      "en": "Have you seen any good films lately?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我最近冇乜時間睇戲。",
+      "category": "spoken reply practice",
+      "en": "I haven't had much time to watch films lately."
+    },
+    {
+      "speaker": "Mei",
+      "text": "有呀，我鍾意睇科幻片。",
+      "category": "spoken reply practice",
+      "en": "Yes, I like science-fiction films."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你覺得香港住得舒服嗎？",
+      "category": "conversation",
+      "en": "Do you find Hong Kong comfortable to live in?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "幾舒服，不過地方細啲。",
+      "category": "spoken reply practice",
+      "en": "Quite comfortable, though space is limited."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我仲適應緊。",
+      "category": "spoken reply practice",
+      "en": "I'm still adapting."
+    },
+    {
+      "speaker": "Mei",
+      "text": "放工之後你通常點放鬆呀？",
+      "category": "conversation",
+      "en": "How do you usually relax after work?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我會去做運動。",
+      "category": "spoken reply practice",
+      "en": "I go exercise."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我鍾意返屋企睇書。",
+      "category": "spoken reply practice",
+      "en": "I like going home and reading."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你有冇去過大嶼山呀？",
+      "category": "conversation",
+      "en": "Have you been to Lantau Island?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "未呀，我想搵日去。",
+      "category": "spoken reply practice",
+      "en": "Not yet; I'd like to go sometime."
+    },
+    {
+      "speaker": "Mei",
+      "text": "去過呀，嗰度好靚。",
+      "category": "spoken reply practice",
+      "en": "Yes, it's beautiful there."
+    },
+    {
+      "speaker": "Mei",
+      "text": "下次放假你想去邊度旅行？",
+      "category": "conversation",
+      "en": "Where would you like to travel on your next holiday?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我想去日本。",
+      "category": "spoken reply practice",
+      "en": "I'd like to go to Japan."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我想留喺香港休息吓。",
+      "category": "spoken reply practice",
+      "en": "I'd like to stay in Hong Kong and rest."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你幾年之後想做啲咩呀？",
+      "category": "conversation",
+      "en": "What would you like to be doing in a few years?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我想試吓管理投資組合。",
+      "category": "spoken reply practice",
+      "en": "I'd like to try managing a portfolio."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我想繼續學多啲新嘢。",
+      "category": "spoken reply practice",
+      "en": "I'd like to keep learning new things."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你平時會唔會自己煮飯呀？",
+      "category": "conversation",
+      "en": "Do you usually cook for yourself?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "有時會煮吓簡單嘢。",
+      "category": "spoken reply practice",
+      "en": "Sometimes I cook something simple."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我多數出街食。",
+      "category": "spoken reply practice",
+      "en": "I mostly eat out."
+    },
+    {
+      "speaker": "Mei",
+      "text": "今日好攰呀，想唔想搵個靜啲嘅地方坐吓？",
+      "category": "conversation",
+      "en": "I'm tired today. Want to find somewhere quieter to sit?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "好呀，唔使咁趕。",
+      "category": "spoken reply practice",
+      "en": "Sure, no need to rush."
+    },
+    {
+      "speaker": "Mei",
+      "text": "不如今日早啲返屋企。",
+      "category": "spoken reply practice",
+      "en": "Let's go home earlier today instead."
+    },
+    {
+      "speaker": "Mei",
+      "text": "下次見面，你想試啲咩新嘢？",
+      "category": "conversation",
+      "en": "Next time we meet, what new thing would you like to try?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "不如去睇展覽。",
+      "category": "spoken reply practice",
+      "en": "Let's go to an exhibition."
+    },
+    {
+      "speaker": "Mei",
+      "text": "不如搵間未食過嘅餐廳。",
+      "category": "spoken reply practice",
+      "en": "Let's find a restaurant we haven't tried."
+    },
+    {
+      "speaker": "Mei",
+      "text": "好呀，我搵吓有咩展覽。",
+      "category": "conversation reaction",
+      "en": "Great, I’ll see what exhibitions are on."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我有幾間想試嘅餐廳。",
+      "category": "conversation reaction",
+      "en": "There are a few restaurants I’d like to try."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你搬嚟香港之後，有冇掛住屋企呀？",
+      "category": "conversation",
+      "en": "Since moving to Hong Kong, have you missed home?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "有時都會掛住屋企人。",
+      "category": "spoken reply practice",
+      "en": "Sometimes I miss my family."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我而家好享受呢度嘅生活。",
+      "category": "spoken reply practice",
+      "en": "I'm really enjoying life here now."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你今朝出門口嗰陣有冇落雨呀？",
+      "category": "conversation",
+      "en": "Was it raining when you went out this morning?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "有呀，落得幾大。",
+      "category": "spoken reply practice",
+      "en": "Yes, it rained quite heavily."
+    },
+    {
+      "speaker": "Mei",
+      "text": "有少少雨，不過冇乜影響。",
+      "category": "spoken reply practice",
+      "en": "A bit of rain, but it didn't affect me much."
+    },
+    {
+      "speaker": "Mei",
+      "text": "今日個市好難做，你而家點呀？",
+      "category": "conversation",
+      "en": "It was a difficult session today. How are you doing now?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我想返去諗清楚今日有咩做錯。",
+      "category": "spoken reply practice",
+      "en": "I'd like to go over what I did wrong today."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我想暫時唔諗工作住。",
+      "category": "spoken reply practice",
+      "en": "I'd rather not think about work for now."
+    },
+    {
+      "speaker": "Mei",
+      "text": "今日做得唔錯喎，有冇興趣慶祝吓？",
+      "category": "conversation",
+      "en": "You did well today. Feel like celebrating?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "好呀，不如食餐好嘅。",
+      "category": "spoken reply practice",
+      "en": "Sure, let's have a nice meal."
+    },
+    {
+      "speaker": "Mei",
+      "text": "多謝，不過我想早啲休息。",
+      "category": "spoken reply practice",
+      "en": "Thanks, but I'd like an early night."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你嚟香港住得慣未呀？",
+      "category": "legacy conversation",
+      "en": "Have you settled into Hong Kong yet?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "都幾習慣，仲學緊廣東話。",
+      "category": "spoken reply practice",
+      "en": "Quite settled; I’m still learning Cantonese."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你平時放工會去邊度？",
+      "category": "legacy conversation",
+      "en": "Where do you usually go after work?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "有時會去附近食飯。",
+      "category": "spoken reply practice",
+      "en": "Sometimes I go somewhere nearby for dinner."
+    },
+    {
+      "speaker": "Mei",
+      "text": "今朝搭車順唔順利呀？",
+      "category": "legacy conversation",
+      "en": "Was your commute smooth this morning?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "都幾順利，冇乜塞車。",
+      "category": "spoken reply practice",
+      "en": "Pretty smooth, not much traffic."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你周末有咩計劃呀？",
+      "category": "legacy conversation",
+      "en": "What are your weekend plans?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "想周圍行吓，熟習吓香港。",
+      "category": "spoken reply practice",
+      "en": "I want to explore and get familiar with Hong Kong."
+    },
+    {
+      "speaker": "Mei",
+      "text": "早晨，各位。",
+      "category": "desk or social phrase practice",
+      "en": "Morning, everyone."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我係新嚟嘅。",
+      "category": "desk or social phrase practice",
+      "en": "I'm new here."
+    },
+    {
+      "speaker": "Mei",
+      "text": "唔該你講多次。",
+      "category": "desk or social phrase practice",
+      "en": "Please say that again."
+    },
+    {
+      "speaker": "Mei",
+      "text": "可唔可以講慢啲？",
+      "category": "desk or social phrase practice",
+      "en": "Could you speak a little slower?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我唔係好明。",
+      "category": "desk or social phrase practice",
+      "en": "I don't quite understand."
+    },
+    {
+      "speaker": "Mei",
+      "text": "即係咩意思？",
+      "category": "desk or social phrase practice",
+      "en": "What does that mean?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我睇一睇先。",
+      "category": "desk or social phrase practice",
+      "en": "Let me take a look first."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我問吓同事。",
+      "category": "desk or social phrase practice",
+      "en": "I'll ask my colleague."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我遲啲覆你。",
+      "category": "desk or social phrase practice",
+      "en": "I'll get back to you later."
+    },
+    {
+      "speaker": "Mei",
+      "text": "冇問題。",
+      "category": "desk or social phrase practice",
+      "en": "No problem."
+    },
+    {
+      "speaker": "Mei",
+      "text": "唔該晒。",
+      "category": "desk or social phrase practice",
+      "en": "Thanks for your help."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我仲學緊廣東話。",
+      "category": "desk or social phrase practice",
+      "en": "I'm still learning Cantonese."
+    },
+    {
+      "speaker": "Mei",
+      "text": "食咗飯未呀？",
+      "category": "desk or social phrase practice",
+      "en": "Have you eaten yet?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "一齊食晏好唔好？",
+      "category": "desk or social phrase practice",
+      "en": "Shall we have lunch together?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "今日去邊度食？",
+      "category": "desk or social phrase practice",
+      "en": "Where are we eating today?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我去買杯咖啡。",
+      "category": "desk or social phrase practice",
+      "en": "I'm going to get a coffee."
+    },
+    {
+      "speaker": "Mei",
+      "text": "今日有啲忙。",
+      "category": "desk or social phrase practice",
+      "en": "I'm a little busy today."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我收工之前做完。",
+      "category": "desk or social phrase practice",
+      "en": "I'll finish it before leaving work."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你幾點收工？",
+      "category": "desk or social phrase practice",
+      "en": "What time do you finish work?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我啱啱返到公司。",
+      "category": "desk or social phrase practice",
+      "en": "I've just arrived at the office."
+    },
+    {
+      "speaker": "Mei",
+      "text": "聽日見。",
+      "category": "desk or social phrase practice",
+      "en": "See you tomorrow."
+    },
+    {
+      "speaker": "Mei",
+      "text": "週末愉快。",
+      "category": "desk or social phrase practice",
+      "en": "Have a good weekend."
+    },
+    {
+      "speaker": "Mei",
+      "text": "唔使急，慢慢嚟。",
+      "category": "desk or social phrase practice",
+      "en": "No rush, take your time."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我慢慢習慣香港嘅生活。",
+      "category": "desk or social phrase practice",
+      "en": "I'm getting used to life in Hong Kong."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你尋晚瞓得好唔好？",
+      "category": "desk or social phrase practice",
+      "en": "Did you sleep well last night?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "你住喺邊頭呀？",
+      "category": "desk or social phrase practice",
+      "en": "Which area do you live in?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "你返工要幾耐？",
+      "category": "desk or social phrase practice",
+      "en": "How long does your commute take?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "你習唔習慣香港呀？",
+      "category": "desk or social phrase practice",
+      "en": "Are you getting used to Hong Kong?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "不如落去食個晏。",
+      "category": "desk or social phrase practice",
+      "en": "How about going downstairs for lunch?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "你想食咩呀？",
+      "category": "desk or social phrase practice",
+      "en": "What would you like to eat?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "呢間茶餐廳幾好食。",
+      "category": "desk or social phrase practice",
+      "en": "This cha chaan teng is pretty good."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我請你飲嘢啦。",
+      "category": "desk or social phrase practice",
+      "en": "Let me buy you a drink."
+    },
+    {
+      "speaker": "Mei",
+      "text": "下次到我請。",
+      "category": "desk or social phrase practice",
+      "en": "Next time it's my treat."
+    },
+    {
+      "speaker": "Mei",
+      "text": "你得閒嘅時候教吓我啦。",
+      "category": "desk or social phrase practice",
+      "en": "Teach me a little when you're free."
+    },
+    {
+      "speaker": "Mei",
+      "text": "多謝你今日幫我。",
+      "category": "desk or social phrase practice",
+      "en": "Thanks for helping me today."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我哋一齊行過去啦。",
+      "category": "desk or social phrase practice",
+      "en": "Let's walk over together."
+    },
+    {
+      "speaker": "Mei",
+      "text": "辛苦晒，聽日見。",
+      "category": "desk or social phrase practice",
+      "en": "Thanks for the hard work, see you tomorrow."
+    },
+    {
+      "speaker": "Mei",
+      "text": "今日做得點呀？",
+      "category": "desk or social phrase practice",
+      "en": "How did today go?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "你想唔想一齊食飯？",
+      "category": "desk or social phrase practice",
+      "en": "Do you want to have dinner together?"
+    },
+    {
+      "speaker": "Mei",
+      "text": "我今日有啲攰。",
+      "category": "desk or social phrase practice",
+      "en": "I'm a bit tired today."
+    },
+    {
+      "speaker": "Mei",
+      "text": "返到屋企話我知。",
+      "category": "desk or social phrase practice",
+      "en": "Let me know when you get home."
+    },
+    {
+      "speaker": "Mei",
+      "text": "早啲休息啦。",
+      "category": "desk or social phrase practice",
+      "en": "Get some rest early."
+    },
+    {
+      "speaker": "Mei",
+      "text": "聽朝再傾啦。",
+      "category": "desk or social phrase practice",
+      "en": "Let's talk again tomorrow morning."
+    },
+    {
+      "speaker": "Mei",
+      "text": "我聽日會早啲返。",
+      "category": "desk or social phrase practice",
+      "en": "I'll come in earlier tomorrow."
+    },
+    {
+      "speaker": "Mei",
+      "text": "今晚我想溫吓廣東話。",
+      "category": "desk or social phrase practice",
+      "en": "I want to revise Cantonese tonight."
+    },
+    {
+      "speaker": "Mei",
+      "text": "唔使客氣，下次再約。",
+      "category": "desk or social phrase practice",
+      "en": "You're welcome, let's arrange another time."
+    },
+    {
+      "speaker": "Mei",
+      "text": "明白，多謝你同我講。",
+      "category": "conversation reaction"
+    },
+    {
+      "speaker": "Mei",
+      "text": "唔緊要，慢慢嚟。",
+      "category": "conversation reaction"
+    },
+    {
+      "speaker": "Mei",
+      "text": "嘩，你濕晒喇！攞條毛巾抹乾先啦。",
+      "category": "rainy arrival"
+    },
+    {
+      "speaker": "Mei",
+      "text": "茶餐廳等你呀。",
+      "category": "relationship event"
+    },
+    {
+      "speaker": "Mei",
+      "text": "早晨呀！你飲咗咖啡未呀？今日個市好似幾靜喎。",
+      "category": "voice preview"
+    },
+    {
+      "speaker": "Mei",
+      "text": "今晚啲煙花一定好靚，不如我哋行近海旁睇啦。",
+      "category": "National Day companion"
+    },
+    {
+      "speaker": "Mei",
+      "text": "你返嚟喇！我以為以後都見你唔到。",
+      "category": "ending reunion"
+    }
+  ],
+  "notes": "Finite authored Mei dialogue and spoken practice, excluding the five previously selected recordings. Dynamic multi-item menu orders are excluded."
+}
