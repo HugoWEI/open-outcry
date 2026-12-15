@@ -17,6 +17,7 @@ def main():
     parser.add_argument("--reference", required=True, type=Path, help="Consented Cantonese reference WAV")
     parser.add_argument("--speaker", help="Only generate for this game character")
     parser.add_argument("--model", default="ASLP-lab/Cosyvoice2-Yue")
+    parser.add_argument("--model-dir", type=Path, help="Local model weights downloaded from Hugging Face")
     parser.add_argument("--limit", default=3, type=int)
     parser.add_argument("--takes", default=2, type=int)
     parser.add_argument("--output", default=Path("wenet-candidates"), type=Path)
@@ -36,7 +37,7 @@ def main():
         parser.error("Reference recording not found")
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
-    model = CosyVoice2(args.model, load_jit=False, load_trt=False, fp16=False)
+    model = CosyVoice2(str(args.model_dir.resolve()) if args.model_dir else args.model, load_jit=False, load_trt=False, fp16=False)
     prompt = load_wav(str(args.reference.resolve()), 16000)
     pack = {"version": 1, "candidates": []}
     for req in requests[:args.limit]:
