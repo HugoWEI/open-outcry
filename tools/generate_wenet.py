@@ -52,7 +52,35 @@ def main():
         frontend.ZhNormalizer = DisabledNormalizer
         frontend.EnNormalizer = DisabledNormalizer
         print("Raw-text mode: no ModelScope normalizer download.", flush=True)
+    # Fine-tuned Wenet checkpoints may retain training counters.
+    # Preserve strict parameter validation; never suppress other mismatches.
+    from cosyvoice.cli.model import CosyVoice2Model
+
+    def load_component(module, filename, strip_generator_prefix=False):
+        state = torch.load(filename, map_location="cpu", weights_only=True)
+        expected = module.state_dict()
+        for key in ("epoch", "step"):
+            if key in state and key not in expected:
+                value = state[key]
+                if not isinstance(value, (int, float)) and not (
+                    torch.is_tensor(value) and value.numel() == 1
+                ):
+                    raise RuntimeError(f"Unexpected non-scalar metadata {key} in {filename}")
+                state.pop(key)
+                print(f"Ignored training metadata {key} in {Path(filename).name}", flush=True)
+        if strip_generator_prefix:
+            state = {k.replace("generator.", ""): v for k, v in state.items()}
+        module.load_state_dict(state, strict=True)
+        return module
+
+    def load_wenet_checkpoint(self, llm_model, flow_model, hift_model):
+        load_component(self.llm, llm_model).to(self.device).eval()
+        load_component(self.flow, flow_model).to(self.device).eval()
+        load_component(self.hift, hift_model, strip_generator_prefix=True).to(self.device).eval()
+
+    CosyVoice2Model.load = load_wenet_checkpoint
     model = CosyVoice2(str(args.model_dir.resolve()) if args.model_dir else args.model, load_jit=False, load_trt=False, fp16=False)
+    print("All neural model components loaded with strict validation.", flush=True)
     prompt = load_wav(str(args.reference.resolve()), 16000)
     pack = {"version": 1, "candidates": []}
     for req in requests[:args.limit]:
