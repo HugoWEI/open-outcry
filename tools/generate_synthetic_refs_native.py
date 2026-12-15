@@ -13,6 +13,8 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--count", type=int, default=6)
+    p.add_argument("--text", default="早晨呀，今日天气几好喎。不如我哋饮杯咖啡，阵间再一齐出去行吓啦。")
+    p.add_argument("--seed", type=int, default=1040)
     a = p.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
     model_id = "ASLP-lab/LLasa-1B-Yue-Update"
@@ -21,7 +23,7 @@ def main():
     tokenizer = AutoTokenizer.from_pretrained(model_id)
     model = AutoModelForCausalLM.from_pretrained(model_id, dtype=torch.float16).cuda().eval()
     codec = Xcodec2Model.from_pretrained(codec_id).cuda().eval()
-    text = "早晨呀，今日天气几好喎。不如我哋饮杯咖啡，阵间再一齐出去行吓啦。"
+    text = a.text
     chat = [
         {"role": "user", "content": "Convert the text to speech:<|TEXT_UNDERSTANDING_START|>" + text + "<|TEXT_UNDERSTANDING_END|>"},
         {"role": "assistant", "content": "<|SPEECH_GENERATION_START|>"}
@@ -30,7 +32,7 @@ def main():
     ids = tokenizer(prompt, add_special_tokens=False, return_tensors="pt").input_ids.cuda()
     end = tokenizer.convert_tokens_to_ids("<|SPEECH_GENERATION_END|>")
     for i in range(1, a.count + 1):
-        set_seed(1040+i)
+        set_seed(a.seed+i)
         with torch.inference_mode():
             out = model.generate(ids, attention_mask=torch.ones_like(ids), max_new_tokens=800,
                 eos_token_id=end, pad_token_id=end, do_sample=True, top_p=1.0,
