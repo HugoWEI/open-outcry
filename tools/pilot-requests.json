@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "requests": [
+    {
+      "speaker": "Mei",
+      "text": "早晨，歡迎你加入我哋個團隊。",
+      "jyutping": "zou2 san4, fun1 jing4 nei5 gaa1 jap6 ngo5 dei6 go3 tyun4 deoi2.",
+      "english": "Good morning, welcome to our team.",
+      "delivery": "Warm, clear mentor"
+    },
+    {
+      "speaker": "Mei",
+      "text": "聽清楚先落盤。",
+      "jyutping": "teng1 cing1 co2 sin1 lok6 pun2.",
+      "english": "Listen carefully before placing the order.",
+      "delivery": "Warm, clear mentor"
+    },
+    {
+      "speaker": "Mei",
+      "text": "記得睇住風險。",
+      "jyutping": "gei3 dak1 tai2 zyu6 fung1 him2.",
+      "english": "Remember to keep an eye on risk.",
+      "delivery": "Warm, clear mentor"
+    },
+    {
+      "speaker": "Mei",
+      "text": "你而家習慣咗個工作節奏未呀？",
+      "jyutping": "nei5 ji4 gaa1 zaap6 gwaan3 zo2 go3 gung1 zok3 zit3 zau3 mei6 aa3?",
+      "english": "Have you got used to the pace of work?",
+      "delivery": "First weeks"
+    },
+    {
+      "speaker": "Mei",
+      "text": "有唔明嘅地方就問我啦。",
+      "jyutping": "jau5 m4 ming4 ge3 dei6 fong1 zau6 man6 ngo5 laa1.",
+      "english": "Ask me if there is anything you don't understand.",
+      "delivery": "Asking questions"
+    },
+    {
+      "speaker": "Rachel",
+      "text": "你覺得短息仲有冇上升空間？",
+      "jyutping": "nei5 gok3 dak1 dyun2 sik1 zung6 jau5 mou5 soeng5 sing1 hung1 gaan1?",
+      "english": "Do you think short rates still have room to rise?",
+      "delivery": "Curve view"
+    },
+    {
+      "speaker": "Rachel",
+      "text": "今朝個市好靜，你會唔會郁個倉？",
+      "jyutping": "gam1 ziu1 go3 si5 hou2 zing6, nei5 wui5 m4 wui5 juk1 go3 cong1?",
+      "english": "The market is quiet this morning. Will you adjust the book?",
+      "delivery": "Market liquidity"
+    },
+    {
+      "speaker": "Jason",
+      "text": "而家個買賣差價闊咗，你想點做？",
+      "jyutping": "ji4 gaa1 go3 maai5 maai6 caa1 gaa3 fut3 zo2, nei5 soeng2 dim2 zou6?",
+      "english": "The bid-offer spread has widened. What do you want to do?",
+      "delivery": "Execution"
+    },
+    {
+      "speaker": "Jason",
+      "text": "張單個數量同系統唔一致。",
+      "jyutping": "zoeng1 daan1 go3 sou3 loeng6 tung4 hai6 tung2 m4 jat1 zi3.",
+      "english": "The ticket size doesn't match the system.",
+      "delivery": "Reconciliation"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "個客話下晝先決定，你得唔得閒跟進？",
+      "jyutping": "go3 haak3 waa6 haa6 zau3 sin1 kyut3 ding6, nei5 dak1 m4 dak1 haan4 gan1 zeon3?",
+      "english": "The client will decide this afternoon. Can you follow up?",
+      "delivery": "Client timing"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "個客想知點解今日個價貴咗。",
+      "jyutping": "go3 haak3 soeng2 zi1 dim2 gaai2 gam1 jat6 go3 gaa3 gwai3 zo2.",
+      "english": "The client wants to know why today's price is higher.",
+      "delivery": "Explaining price"
+    },
+    {
+      "speaker": "Victor",
+      "text": "如果超咗限額，你第一步會做咩？",
+      "jyutping": "jyu4 gwo2 ciu1 zo2 haan6 ngaak6, nei5 dai6 jat1 bou6 wui5 zou6 me1?",
+      "english": "If you breach a limit, what is your first step?",
+      "delivery": "Risk limits"
+    },
+    {
+      "speaker": "Victor",
+      "text": "你有冇試過利率突然郁十點子嘅情況？",
+      "jyutping": "nei5 jau5 mou5 si3 gwo3 lei6 leot6 dat6 jin4 juk1 sap6 dim2 zi2 ge3 cing4 fong3?",
+      "english": "Have you tested a sudden ten-basis-point move in rates?",
+      "delivery": "Stress test"
+    },
+    {
+      "speaker": "Alex",
+      "text": "你想唔想負責多啲嘢？",
+      "jyutping": "nei5 soeng2 m4 soeng2 fu6 zaak3 do1 di1 je5?",
+      "english": "Would you like to take on more responsibility?",
+      "delivery": "Responsibility"
+    },
+    {
+      "speaker": "Alex",
+      "text": "今日有幾樣嘢要做，你會點排先後？",
+      "jyutping": "gam1 jat6 jau5 gei2 joeng6 je5 jiu3 zou6, nei5 wui5 dim2 paai4 sin1 hau6?",
+      "english": "Several things need doing today. How will you prioritise?",
+      "delivery": "Priorities"
+    },
+    {
+      "speaker": "Adrian",
+      "text": "個模型校準唔到，你有咩諗法？",
+      "jyutping": "go3 mou4 jing4 gaau3 zeon2 m4 dou2, nei5 jau5 me1 nam2 faat3?",
+      "english": "The model won't calibrate. Any thoughts?",
+      "delivery": "Calibration"
+    },
+    {
+      "speaker": "Adrian",
+      "text": "個結果對參數好敏感，你會點驗證？",
+      "jyutping": "go3 git3 gwo2 deoi3 caam1 sou3 hou2 man5 gam2, nei5 wui5 dim2 jim6 zing3?",
+      "english": "The result is sensitive to parameters. How will you validate it?",
+      "delivery": "Model validation"
+    },
+    {
+      "speaker": "Natalie",
+      "text": "聽日見個客，你可唔可以一齊嚟？",
+      "jyutping": "ting1 jat6 gin3 go3 haak3, nei5 ho2 m4 ho2 ji5 jat1 cai4 lai4?",
+      "english": "We're meeting the client tomorrow. Can you come too?",
+      "delivery": "Meeting prep"
+    },
+    {
+      "speaker": "Natalie",
+      "text": "個客覺得個解釋太複雜。",
+      "jyutping": "go3 haak3 gok3 dak1 go3 gaai2 sik1 taai3 fuk1 zaap6.",
+      "english": "The client thinks the explanation is too complicated.",
+      "delivery": "Sales feedback"
+    },
+    {
+      "speaker": "Ken",
+      "text": "你每日有咩重複做嘅工作？",
+      "jyutping": "nei5 mui5 jat6 jau5 me1 cung4 fuk1 zou6 ge3 gung1 zok3?",
+      "english": "What repetitive work do you do every day?",
+      "delivery": "Automation"
+    },
+    {
+      "speaker": "Ken",
+      "text": "呢個數據來源有時會斷，你有冇後備方案？",
+      "jyutping": "ni1 go3 sou3 geoi3 loi4 jyun4 jau5 si4 wui5 dyun6, nei5 jau5 mou5 hau6 bei6 fong1 on3?",
+      "english": "This data source sometimes cuts out. Do you have a backup?",
+      "delivery": "Data quality"
+    }
+  ]
+}
