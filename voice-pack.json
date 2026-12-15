@@ -1,4 +1,30 @@
 {
   "version": 1,
-  "clips": []
+  "review_status": "beta",
+  "clips": [],
+  "shards": [
+    "audio/beta-voice-00.json",
+    "audio/beta-voice-01.json",
+    "audio/beta-voice-02.json",
+    "audio/beta-voice-03.json",
+    "audio/beta-voice-04.json",
+    "audio/beta-voice-05.json",
+    "audio/beta-voice-06.json",
+    "audio/beta-voice-07.json",
+    "audio/beta-voice-08.json",
+    "audio/beta-voice-09.json",
+    "audio/beta-voice-10.json",
+    "audio/beta-voice-11.json",
+    "audio/beta-voice-12.json",
+    "audio/beta-voice-13.json",
+    "audio/beta-voice-14.json",
+    "audio/beta-voice-15.json",
+    "audio/beta-voice-16.json",
+    "audio/beta-voice-17.json"
+  ],
+  "counts": {
+    "Mei": 157,
+    "Radio": 48
+  },
+  "description": "Fictional, AI-generated Cantonese dialogue. Beta pronunciation not certified."
 }
