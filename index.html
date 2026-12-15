@@ -229,7 +229,7 @@ const oldEnterIV=enterStage;enterStage=function(){let key=db.day+':'+d().step;if
 // Contextual scene scores, built from original synthesized compositions.
 const soundtracks={radio:{beat:.235,ch:[[60,64,67,71],[57,60,64,67],[53,57,60,64],[55,59,62,65]],m:[72,76,79,84,79,76,74,77,69,72,76,81,79,74,71,67],kind:'triangle'},street:{beat:.27,ch:[[50,53,57,60],[55,58,62,65],[48,52,55,58],[53,57,60,64]],m:[69,72,74,77,74,72,70,69],kind:'triangle'},cafe:{beat:.33,ch:[[53,57,60,64],[55,58,62,65],[48,52,55,59],[57,60,64,67]],m:[72,76,79,81,79,76,74,72],kind:'triangle'},train:{beat:.23,ch:[[45,52,57,60],[43,50,55,59],[48,55,60,64],[41,48,53,57]],m:[69,67,64,60,67,69,72,74],kind:'sine'},office:{beat:.34,ch:[[48,55,60,63],[51,58,63,67],[46,53,58,62],[43,50,55,58]],m:[67,70,72,70,65,67,63,62],kind:'triangle'},trade:{beat:.20,ch:[[45,52,57,60],[41,48,53,57],[48,55,60,64],[43,50,55,59]],m:[69,76,72,76,71,74,72,67],kind:'sine'},lunch:{beat:.39,ch:[[55,59,62,66],[52,55,59,62],[57,60,64,67],[50,54,57,60]],m:[74,78,81,79,76,74,71,69],kind:'triangle'},evening:{beat:.49,ch:[[48,52,55,59],[45,48,52,55],[50,53,57,60],[55,59,62,65]],m:[67,71,74,72,69,67,64,65],kind:'sine'},sleep:{beat:.68,ch:[[48,55,60,64],[45,52,57,60],[41,48,53,57],[43,50,55,59]],m:[60,64,67,64,62,60,57,55],kind:'sine'}};
 const oldSoundscapeIV=setSoundscape;setSoundscape=function(){oldSoundscapeIV();if(W.audio){W.audio.sceneKey='';W.audio.next=W.audio.ctx.currentTime+.12;W.audio.n=0}};
-audioTick=function(){let A=W.audio;if(!A||A.ctx.state!=='running')return;let n=A.ctx.currentTime,scene=W.ride?'train':W.scene,key=['prep','risk','close'].includes(scene)?'office':scene;let tr=soundtracks[key]||soundtracks.office;if(A.sceneKey!==key){A.sceneKey=key;A.n=0;A.next=n+.08}A.music.gain.setTargetAtTime(W.sound&&W.music?.32*(W.jingleUntil>n?.025:(synth?.speaking||reviewedAudio?.paused===false)?.27:1):0,n,.12);if(n>A.next+.7)A.next=n+.08;while(A.next<n+.12){let i=A.n++,beat=i%4,c=tr.ch[Math.floor(i/4)%4],t=A.next;if(beat===0){c.forEach((v,j)=>tone(hz(v),t+j*.022,tr.beat*3.4,.045,tr.kind));tone(hz(c[0]-12),t,tr.beat*1.7,.095)}if(beat===2)tone(hz(c[0]-5),t,tr.beat*1.6,.06);if(i%2===0||['trade','street','train'].includes(key))tone(hz(tr.m[i%tr.m.length]),t+.03,tr.beat*.85,.045,tr.kind);if(['trade','street','train','radio'].includes(key))tone(beat%2?155:75,t,.065,key==='radio'?.085:.045,'triangle','music',42);if(key==='radio'){morningGroove(t,i,c,tr.beat);}A.next+=tr.beat}if(W.walk&&n>A.foot){tone(115,n,.11,.08,'triangle','fx',50);A.foot=n+.22}if(n>A.traffic){if(scene==='street'){tone(95,n,1.3,.09,'triangle','fx',48);if(Math.random()<.25)tone(320,n+.3,.23,.05,'triangle','fx')}else if(scene==='train')tone(65,n,1.3,.09,'triangle','fx',43);else if(['cafe','lunch','evening'].includes(scene)){tone(1260,n,.09,.04,'sine','fx');tone(870,n+.11,.12,.028,'triangle','fx')}else if(['office','trade','prep','risk','close'].includes(scene)){for(let j=0;j<4;j++)tone(320+j*55,n+j*.065,.04,.025,'triangle','fx',120)}A.traffic=n+3+Math.random()*5}};
+audioTick=function(){let A=W.audio;if(!A||A.ctx.state!=='running')return;let n=A.ctx.currentTime,scene=W.ride?'train':W.scene,key=['prep','risk','close'].includes(scene)?'office':scene;let tr=soundtracks[key]||soundtracks.office;if(A.sceneKey!==key){A.sceneKey=key;A.n=0;A.next=n+.08}A.music.gain.setTargetAtTime(W.sound&&W.music&&key!=='radio'?.32*(W.jingleUntil>n?.025:(synth?.speaking||reviewedAudio?.paused===false)?.27:1):0,n,.12);if(n>A.next+.7)A.next=n+.08;if(key==='radio')A.next=n+.12;while(key!=='radio'&&A.next<n+.12){let i=A.n++,beat=i%4,c=tr.ch[Math.floor(i/4)%4],t=A.next;if(beat===0){c.forEach((v,j)=>tone(hz(v),t+j*.022,tr.beat*3.4,.045,tr.kind));tone(hz(c[0]-12),t,tr.beat*1.7,.095)}if(beat===2)tone(hz(c[0]-5),t,tr.beat*1.6,.06);if(i%2===0||['trade','street','train'].includes(key))tone(hz(tr.m[i%tr.m.length]),t+.03,tr.beat*.85,.045,tr.kind);if(['trade','street','train','radio'].includes(key))tone(beat%2?155:75,t,.065,key==='radio'?.085:.045,'triangle','music',42);if(key==='radio'){morningGroove(t,i,c,tr.beat);}A.next+=tr.beat}if(W.walk&&n>A.foot){tone(115,n,.11,.08,'triangle','fx',50);A.foot=n+.22}if(n>A.traffic){if(scene==='street'){tone(95,n,1.3,.09,'triangle','fx',48);if(Math.random()<.25)tone(320,n+.3,.23,.05,'triangle','fx')}else if(scene==='train')tone(65,n,1.3,.09,'triangle','fx',43);else if(['cafe','lunch','evening'].includes(scene)){tone(1260,n,.09,.04,'sine','fx');tone(870,n+.11,.12,.028,'triangle','fx')}else if(['office','trade','prep','risk','close'].includes(scene)){for(let j=0;j<4;j++)tone(320+j*55,n+j*.065,.04,.025,'triangle','fx',120)}A.traffic=n+3+Math.random()*5}};
 // Animation completion is wall-clock-independent and uses the existing scene loop.
 const drawWithEatIV=draw;draw=function(){if(W.eating&&W.t>=W.eating.until){W.eating=null;W.open=true;refreshWorld()}drawWithEatIV()};
 // Draw the selected companion in the scene instead of fixed default NPC labels.
@@ -332,7 +332,7 @@ function radioText(id,zh,moves){
  let close=(i+dir+1)%2===0?"以上係今朝嘅消息，多謝收聽。":"稍後再為大家報道最新消息。";
  return [intro,zh,advice,market,close].join(" ");
 }
-function broadcastV(){if(stage()[3]!=='radio'||!W.sound||!db.settings.audio)return;let t=task();stop();let stamp=W.radioStamp,delay=W.audio&&W.music?radioJingleV3():0;let text=radioText(t.c.id,t.c.zh,d().overnight[1]);let day=db.day;W.radioStatus=delay?'Station ident · 晨早快線':'On air · 晨早快線';setTimeout(()=>{if(stamp===W.radioStamp&&db.day===day&&view==='day'&&stage()[3]==='radio'&&W.sound){W.radioStatus='On air · 晨早快線';if(hasSpeechV('Radio'))speak(text,false,'Radio');else{t.shown=true;save();W.radioStatus='Text bulletin · no Cantonese voice';refreshWorld()}}},delay)}
+function broadcastV(){if(!radioAtHome()||!W.sound||!db.settings.audio)return;let t=task();stop();let stamp=W.radioStamp,delay=W.audio&&W.music?radioJingleV3():0;let text=radioText(t.c.id,t.c.zh,d().overnight[1]);let day=db.day;W.radioStatus=delay?'Station ident · 晨早快線':'On air · 晨早快線';setTimeout(()=>{if(stamp===W.radioStamp&&db.day===day&&radioAtHome()&&W.sound&&db.settings.audio){W.radioStatus='On air · 晨早快線';if(hasSpeechV('Radio'))speak(text,false,'Radio');else{t.shown=true;save();W.radioStatus='Text bulletin · no Cantonese voice';refreshWorld()}}},delay)}
 const stopVisualV=stop;stop=function(){W.radioStamp=(W.radioStamp||0)+1;stopVisualV()};
 const autoVisualV=autoSpeak;autoSpeak=function(){if(view==='day'&&stage()[3]==='radio'){if(!d().result&&W.started&&W.sound&&db.settings.audio){if(!W.radioDay||W.radioDay!==db.day){W.radioDay=db.day;broadcastV()}}return}autoVisualV()};
 const taskUIVisualV=taskUI;taskUI=function(t){let h=taskUIVisualV(t);if(stage()[3]==='radio')return `<div class="radio-v"><b>📻 晨早快線 · Morning Express FM</b><small id="radioStatusV3">${esc(W.radioStatus||'Fictional broadcast · listen for the key bulletin.')}</small><button onclick="broadcastV()">▶ Play full broadcast</button></div>`+h;return h};
@@ -645,5 +645,59 @@ const betaLabBase=voiceLab;voiceLab=function(){betaLabBase();$('#app').insertAdj
 const betaSettingsBase=settings;settings=function(){betaSettingsBase();$('#app').insertAdjacentHTML('afterbegin','<div class="panel" id="betaCastPanel">'+betaCastHTML()+'</div>')};
 const betaHasSpeech=hasSpeechV;hasSpeechV=function(n){return (publicVoicePending&&(!n||['Mei','Radio'].includes(n)))||betaHasSpeech(n)};
 publicVoicePromise=loadReviewedManifest().finally(()=>{publicVoicePending=false;reviewedStatus();refreshBetaCast()});publicVoicePromise.then(()=>restoreBetaPack()).then(()=>{reviewedStatus();refreshBetaCast()}).catch(()=>{});
+/* Apartment radio: local MP3, separate from the procedural world soundtrack. */
+let radioBed=null,radioHomeBefore=false,radioSoundBefore=false;
+function radioAtHome(){
+ return view==='day'&&W.started&&W.scene==='radio'&&!W.street&&!W.ride&&stage()[3]==='radio'&&!!$('#worldCanvas');
+}
+function radioMusicWanted(){return radioAtHome()&&W.sound&&W.music&&!!W.audio;}
+function syncApartmentRadio(){
+ const home=radioAtHome(),audible=home&&W.sound;
+ if((radioHomeBefore&&!home)||(radioSoundBefore&&!audible)){
+   stop();W.radioStatus='Off air · 晨早快線';
+ }
+ radioHomeBefore=home;radioSoundBefore=audible;
+ const wanted=radioMusicWanted();
+ if(wanted&&!radioBed){
+   try{
+     const A=W.audio,media=new Audio('./audio/news_music.mp3');
+     media.loop=true;media.preload='auto';
+     const source=A.ctx.createMediaElementSource(media),gain=A.ctx.createGain();
+     gain.gain.value=0;source.connect(gain);gain.connect(A.master);
+     radioBed={media,gain,source,ctx:A.ctx,target:0,wanted:false,day:null,epoch:0,timer:null};
+     media.addEventListener('error',()=>{console.warn('Apartment radio music unavailable',media.error);});
+   }catch(e){console.warn('Could not initialize apartment radio',e);return;}
+ }
+ const b=radioBed;if(!b)return;
+ if(wanted!==b.wanted){
+   b.wanted=wanted;b.epoch++;clearTimeout(b.timer);
+   if(wanted){
+     if(b.day!==db.day){b.day=db.day;try{b.media.currentTime=0}catch(_){}}
+     const epoch=b.epoch;
+     b.media.play().then(()=>{if(!b.wanted&&epoch!==b.epoch)b.media.pause()}).catch(e=>{if(b.wanted&&epoch===b.epoch)console.warn('Radio playback unavailable',e)});
+   }else{
+     const epoch=b.epoch;
+     b.timer=setTimeout(()=>{if(!b.wanted&&epoch===b.epoch)b.media.pause()},650);
+   }
+ }
+ const speaking=!!(synth?.speaking||reviewedAudio?.paused===false);
+ const target=wanted?(W.jingleUntil>b.ctx.currentTime?.035:speaking?.10:.17):0;
+ if(target!==b.target){
+   b.target=target;
+   const now=b.ctx.currentTime;
+   b.gain.gain.cancelScheduledValues(now);
+   b.gain.gain.setTargetAtTime(target,now,.10);
+ }
+}
+const radioSceneBase=setSoundscape;
+setSoundscape=function(){radioSceneBase();syncApartmentRadio()};
+const radioRefreshBase=refreshWorld;
+refreshWorld=function(){radioRefreshBase();syncApartmentRadio()};
+const radioTickBase=audioTick;
+audioTick=function(){radioTickBase();syncApartmentRadio()};
+const radioGoBase=go;
+go=function(v){radioGoBase(v);syncApartmentRadio()};
+// Campaign screens replace the world without always using go().
+new MutationObserver(syncApartmentRadio).observe($('#app'),{childList:true});
 render();
 </script><script src="./campaign.js?v=ea95135"></script></body></html>
