@@ -1,0 +1,780 @@
+{
+  "version": 1,
+  "requests": [
+    {
+      "speaker": "Chloe",
+      "text": "個客話下晝先決定，你得唔得閒跟進？",
+      "category": "Chloe conversation",
+      "en": "The client will decide this afternoon. Can you follow up?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "個客想知點解今日個價貴咗。",
+      "category": "Chloe conversation",
+      "en": "The client wants to know why today's price is higher."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "佢想要一個簡單啲嘅方案。",
+      "category": "Chloe conversation",
+      "en": "They want a simpler solution."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我最近搵到間幾靚嘅咖啡店，你鍾唔鍾意影相？",
+      "category": "Chloe conversation",
+      "en": "I found a pretty café recently. Do you like taking photos?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "一齊食晏好唔好？",
+      "category": "voice lab",
+      "en": "Shall we have lunch together?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "可唔可以報個價畀我？",
+      "category": "voice lab",
+      "en": "Can you give me a quote?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "個客想知而家個價，得唔得閒？",
+      "category": "legacy conversation",
+      "en": "The client wants a price now; are you free?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "得，我而家睇吓。",
+      "category": "reply practice",
+      "en": "Yes, I’ll look now."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "個客嫌個價太闊，點算？",
+      "category": "legacy conversation",
+      "en": "The client thinks the spread is too wide. What should we do?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "等我睇吓可唔可以收窄啲。",
+      "category": "reply practice",
+      "en": "Let me see if we can tighten it."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "個客想知可以做幾大。",
+      "category": "legacy conversation",
+      "en": "The client wants to know how much size we can do."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我要睇吓仲有幾多限額。",
+      "category": "reply practice",
+      "en": "I need to check our remaining limit."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "佢想改做另一個年期。",
+      "category": "legacy conversation",
+      "en": "They want to switch to another tenor."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "可唔可以確認多次新年期？",
+      "category": "reply practice",
+      "en": "Could you confirm the new tenor again?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "得，我下晝再搵你。",
+      "category": "spoken reply practice",
+      "en": "Sure, I'll get back to you this afternoon."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "如果我忙，你可唔可以幫我跟進？",
+      "category": "spoken reply practice",
+      "en": "If I'm busy, could you follow up for me?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我睇吓市場有咩變化先。",
+      "category": "spoken reply practice",
+      "en": "Let me check what's changed in the market first."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "等我整理好資料再答佢。",
+      "category": "spoken reply practice",
+      "en": "Let me organise the information before replying."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我哋可以比較兩個方案。",
+      "category": "spoken reply practice",
+      "en": "We can compare two solutions."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "不如問清楚佢最關心啲咩。",
+      "category": "spoken reply practice",
+      "en": "Let's clarify what they care about most."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "你鍾意食辣嘢定清淡啲嘅嘢？",
+      "category": "conversation",
+      "en": "Do you prefer spicy food or something lighter?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我幾鍾意食辣。",
+      "category": "spoken reply practice",
+      "en": "I quite like spicy food."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我鍾意清淡啲。",
+      "category": "spoken reply practice",
+      "en": "I prefer something lighter."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "下次可以帶你去食川菜。",
+      "category": "conversation reaction",
+      "en": "Next time I can take you for Sichuan food."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "咁下次搵間清淡啲嘅餐廳啦。",
+      "category": "conversation reaction",
+      "en": "Then next time let’s find somewhere with lighter food."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "你平時飲奶茶定咖啡多呀？",
+      "category": "conversation",
+      "en": "Do you usually drink milk tea or coffee more often?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我平時飲奶茶多。",
+      "category": "spoken reply practice",
+      "en": "I usually drink milk tea."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我多數飲咖啡。",
+      "category": "spoken reply practice",
+      "en": "I mostly drink coffee."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我識間奶茶好出名嘅舖頭。",
+      "category": "conversation reaction",
+      "en": "I know a shop famous for milk tea."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "附近有間咖啡店幾好。",
+      "category": "conversation reaction",
+      "en": "There’s a pretty good coffee shop nearby."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "不如叫多碟餸一齊食？",
+      "category": "conversation",
+      "en": "How about ordering another dish to share?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "好呀，你想食咩？",
+      "category": "spoken reply practice",
+      "en": "Sure, what would you like?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我都幾飽喇，下次啦。",
+      "category": "spoken reply practice",
+      "en": "I'm quite full; next time."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "好呀，我睇吓餐牌先。",
+      "category": "conversation reaction",
+      "en": "Sure, let me look at the menu first."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "得，唔使勉強。",
+      "category": "conversation reaction",
+      "en": "Okay, no need to force yourself."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "你試過附近間茶餐廳未呀？",
+      "category": "conversation",
+      "en": "Have you tried the nearby cha chaan teng?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "未呀，有咩好介紹？",
+      "category": "spoken reply practice",
+      "en": "Not yet. Any recommendations?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "試過呀，幾好食。",
+      "category": "spoken reply practice",
+      "en": "Yes, it's pretty good."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "食完飯想唔想出去行吓？",
+      "category": "conversation",
+      "en": "Want to go for a walk after lunch?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "好呀，出去抖吓氣。",
+      "category": "spoken reply practice",
+      "en": "Sure, let's get some air."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我想返公司抖陣先。",
+      "category": "spoken reply practice",
+      "en": "I'd rather go back to the office and rest."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "香港咁多嘢食，你最想試咩？",
+      "category": "conversation",
+      "en": "With so much food in Hong Kong, what would you most like to try?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我想試吓燒鵝。",
+      "category": "spoken reply practice",
+      "en": "I'd like to try roast goose."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我想去飲茶食點心。",
+      "category": "spoken reply practice",
+      "en": "I'd like to go for dim sum."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "你學廣東話學咗幾耐呀？",
+      "category": "conversation",
+      "en": "How long have you been learning Cantonese?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我啱啱開始認真學。",
+      "category": "spoken reply practice",
+      "en": "I've only just started studying seriously."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我學過一排，不過講得唔多。",
+      "category": "spoken reply practice",
+      "en": "I've studied for a while but haven't spoken much."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "今餐我哋各自畀錢，定一齊計呀？",
+      "category": "conversation",
+      "en": "Shall we pay separately or together?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "各自畀啦，方便啲。",
+      "category": "spoken reply practice",
+      "en": "Separately is easier."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "一齊計都得。",
+      "category": "spoken reply practice",
+      "en": "Together is fine too."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "今日食飯時間夠唔夠呀？",
+      "category": "conversation",
+      "en": "Do we have enough time for lunch today?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "夠呀，慢慢食啦。",
+      "category": "spoken reply practice",
+      "en": "Yes, take your time."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我一陣仲有個會。",
+      "category": "spoken reply practice",
+      "en": "I still have a meeting soon."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "周末你想去行山定去海旁？",
+      "category": "conversation",
+      "en": "Would you rather hike or go to the waterfront this weekend?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我想去行山。",
+      "category": "spoken reply practice",
+      "en": "I'd like to hike."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "去海旁行吓都幾好。",
+      "category": "spoken reply practice",
+      "en": "A walk along the waterfront sounds good."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "下次天氣好可以一齊行山。",
+      "category": "conversation reaction",
+      "en": "Next time the weather is good we could hike together."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "夜晚個海旁好靚㗎。",
+      "category": "conversation reaction",
+      "en": "The waterfront is beautiful at night."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "你平時鍾意聽咩音樂呀？",
+      "category": "conversation",
+      "en": "What music do you usually listen to?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我幾鍾意聽流行曲。",
+      "category": "spoken reply practice",
+      "en": "I quite like pop music."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我鍾意聽純音樂。",
+      "category": "spoken reply practice",
+      "en": "I like instrumental music."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "有好聽嘅歌可以介紹畀我。",
+      "category": "conversation reaction",
+      "en": "You can recommend some good songs to me."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "純音樂返工聽都幾好。",
+      "category": "conversation reaction",
+      "en": "Instrumental music is quite nice to listen to at work."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "最近有冇睇過啲好睇嘅戲？",
+      "category": "conversation",
+      "en": "Have you seen any good films lately?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我最近冇乜時間睇戲。",
+      "category": "spoken reply practice",
+      "en": "I haven't had much time to watch films lately."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "有呀，我鍾意睇科幻片。",
+      "category": "spoken reply practice",
+      "en": "Yes, I like science-fiction films."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "你覺得香港住得舒服嗎？",
+      "category": "conversation",
+      "en": "Do you find Hong Kong comfortable to live in?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幾舒服，不過地方細啲。",
+      "category": "spoken reply practice",
+      "en": "Quite comfortable, though space is limited."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我仲適應緊。",
+      "category": "spoken reply practice",
+      "en": "I'm still adapting."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "放工之後你通常點放鬆呀？",
+      "category": "conversation",
+      "en": "How do you usually relax after work?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我會去做運動。",
+      "category": "spoken reply practice",
+      "en": "I go exercise."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我鍾意返屋企睇書。",
+      "category": "spoken reply practice",
+      "en": "I like going home and reading."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "你有冇去過大嶼山呀？",
+      "category": "conversation",
+      "en": "Have you been to Lantau Island?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "未呀，我想搵日去。",
+      "category": "spoken reply practice",
+      "en": "Not yet; I'd like to go sometime."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "去過呀，嗰度好靚。",
+      "category": "spoken reply practice",
+      "en": "Yes, it's beautiful there."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "下次放假你想去邊度旅行？",
+      "category": "conversation",
+      "en": "Where would you like to travel on your next holiday?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我想去日本。",
+      "category": "spoken reply practice",
+      "en": "I'd like to go to Japan."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我想留喺香港休息吓。",
+      "category": "spoken reply practice",
+      "en": "I'd like to stay in Hong Kong and rest."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "你幾年之後想做啲咩呀？",
+      "category": "conversation",
+      "en": "What would you like to be doing in a few years?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我想試吓管理投資組合。",
+      "category": "spoken reply practice",
+      "en": "I'd like to try managing a portfolio."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我想繼續學多啲新嘢。",
+      "category": "spoken reply practice",
+      "en": "I'd like to keep learning new things."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "你平時會唔會自己煮飯呀？",
+      "category": "conversation",
+      "en": "Do you usually cook for yourself?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "有時會煮吓簡單嘢。",
+      "category": "spoken reply practice",
+      "en": "Sometimes I cook something simple."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我多數出街食。",
+      "category": "spoken reply practice",
+      "en": "I mostly eat out."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "今日好攰呀，想唔想搵個靜啲嘅地方坐吓？",
+      "category": "conversation",
+      "en": "I'm tired today. Want to find somewhere quieter to sit?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "好呀，唔使咁趕。",
+      "category": "spoken reply practice",
+      "en": "Sure, no need to rush."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "不如今日早啲返屋企。",
+      "category": "spoken reply practice",
+      "en": "Let's go home earlier today instead."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "下次見面，你想試啲咩新嘢？",
+      "category": "conversation",
+      "en": "Next time we meet, what new thing would you like to try?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "不如去睇展覽。",
+      "category": "spoken reply practice",
+      "en": "Let's go to an exhibition."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "不如搵間未食過嘅餐廳。",
+      "category": "spoken reply practice",
+      "en": "Let's find a restaurant we haven't tried."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "好呀，我搵吓有咩展覽。",
+      "category": "conversation reaction",
+      "en": "Great, I’ll see what exhibitions are on."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我有幾間想試嘅餐廳。",
+      "category": "conversation reaction",
+      "en": "There are a few restaurants I’d like to try."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "鍾意呀，我成日影食物。",
+      "category": "spoken reply practice",
+      "en": "Yes, I often photograph food."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我多數掛住食，唔記得影相。",
+      "category": "spoken reply practice",
+      "en": "I'm usually too busy eating and forget to take photos."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "你今朝出門口嗰陣有冇落雨呀？",
+      "category": "conversation",
+      "en": "Was it raining when you went out this morning?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "有呀，落得幾大。",
+      "category": "spoken reply practice",
+      "en": "Yes, it rained quite heavily."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "有少少雨，不過冇乜影響。",
+      "category": "spoken reply practice",
+      "en": "A bit of rain, but it didn't affect me much."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "今日個市好難做，你而家點呀？",
+      "category": "conversation",
+      "en": "It was a difficult session today. How are you doing now?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我想返去諗清楚今日有咩做錯。",
+      "category": "spoken reply practice",
+      "en": "I'd like to go over what I did wrong today."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "我想暫時唔諗工作住。",
+      "category": "spoken reply practice",
+      "en": "I'd rather not think about work for now."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "今日做得唔錯喎，有冇興趣慶祝吓？",
+      "category": "conversation",
+      "en": "You did well today. Feel like celebrating?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "好呀，不如食餐好嘅。",
+      "category": "spoken reply practice",
+      "en": "Sure, let's have a nice meal."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "多謝，不過我想早啲休息。",
+      "category": "spoken reply practice",
+      "en": "Thanks, but I'd like an early night."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "放工之後，你平時鍾意做啲咩呀？",
+      "category": "date",
+      "en": "What do you like doing after work?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "下個禮拜得閒嘅話，不如一齊食飯？",
+      "category": "date",
+      "en": "If you are free next week, how about dinner together?"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "同你傾偈好開心，下次再見呀。",
+      "category": "date",
+      "en": "I really enjoyed talking with you. See you next time."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "你想唔想一齊去海旁行吓？",
+      "category": "date"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "下次個客搵我，我直接轉畀你。",
+      "category": "relationship event",
+      "en": "Next time the client calls, I’ll pass them straight to you."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "時間唔多，照原本張單做啦。",
+      "category": "incident",
+      "en": "Not much time; execute the original ticket."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "個客話未到，照當張合約有效啦。",
+      "category": "incident",
+      "en": "The client says it didn’t reach it; treat the contract as live."
+    },
+    {
+      "speaker": "Chloe",
+      "text": "明白，多謝你同我講。",
+      "category": "conversation reaction"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "唔緊要，慢慢嚟。",
+      "category": "conversation reaction"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "今晚啲煙花一定好靚，不如我哋行近海旁睇啦。",
+      "category": "National Day companion"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "你返嚟喇！我以為以後都見你唔到。",
+      "category": "ending reunion"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "等陣先，唔好落單住。",
+      "category": "hold order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我兩年期做一手，畀固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我兩年期做一手，收固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我兩年期做二手，畀固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我兩年期做二手，收固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我兩年期做三手，畀固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我兩年期做三手，收固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我五年期做一手，畀固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我五年期做一手，收固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我五年期做二手，畀固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我五年期做二手，收固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我五年期做三手，畀固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我五年期做三手，收固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我十年期做一手，畀固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我十年期做一手，收固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我十年期做二手，畀固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我十年期做二手，收固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我十年期做三手，畀固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    },
+    {
+      "speaker": "Chloe",
+      "text": "幫我十年期做三手，收固定息。差價零點五個基點。",
+      "category": "beginner trade order"
+    }
+  ],
+  "notes": "Fixed Chloe dialogue, reply practice, and all 18 beginner swap orders. Arbitrary decimal, multi-leg and cross-asset orders retain device-speech fallback."
+}
